@@ -1,0 +1,697 @@
+*{
+    margin: 0px;
+  padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow-x: hidden;
+     
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+.header{
+
+  position: fixed;
+  z-index: 1;
+}
+/* 
+
+
+  .navbar-layout{
+    height: 600px; 
+      width: 1300px; 
+    background-image: url(hero_bts_2025__kjxalx8t7ia2_large.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+      
+    
+ 
+
+  } */
+   .navbar-layout{
+    background-image: url(hero_bts_2025__kjxalx8t7ia2_large.jpg);
+
+   }
+
+  .navbar-layout{
+padding: 10px;
+margin-left: 30;
+font-size: 16px;
+
+  }
+  .navbars{
+    padding: 10PX;
+    font-size: 16px;
+    background-color: rgb(253, 253, 253);
+  }
+  .header{
+    background-color: rgb(244, 249, 249);
+    width: 100%;
+    color: gray;
+    
+  
+  }
+  .navbars li{
+   display: inline;
+   padding: 10px;
+   margin: 2px;
+ 
+
+  }
+  .body-layout{
+    position: relative;
+    bottom: -50px;
+    left: 400px;
+    padding: 10px;
+  }
+  .H4{
+    margin: 10px;
+    padding: 20px;
+    font-size: 35px;
+  width: 180px;
+
+  border: 1px solid royalblue;
+  border-radius: 30px;
+  background-color: royalblue;
+  color: white;
+
+  }
+  .p1{
+    margin: 10px;
+    position: relative;
+    left: 10px;
+    padding: 10px;
+font-size: 18px;
+    width: 200px;
+    border: 1px solid royalblue;
+    border-radius: 30px;
+    color: white;
+    background-color: royalblue;
+
+  }
+  .heading-4{
+    margin: 10px;
+    padding: 10px;
+    font-size: 35px;
+    width: 230px;
+    border: 1px solid royalblue;
+    border-radius: 30px;
+    color: white;
+    background-color: royalblue;
+    text-align: center;
+  }
+  .mybtn{
+    margin: 10px;
+    position: relative;
+    left: 90px;
+    padding: 15px;
+    border: 1px solid royalblue;
+    border-radius: 20px ;
+    color: royalblue;
+    width: 80px;
+  }
+  .mybtn:hover{
+color: white;
+background-color: royalblue;
+  }
+  .imoge{
+    position: relative;
+    top: 300px;
+    right: 20px;
+  }
+  .Body-images-layout{
+    position: relative;
+    bottom: 500px;
+    left: 600px;
+  }
+  .img2{
+     position: relative;
+ 
+right: 130px;
+
+  }
+  /* body layout 2 */
+  .body-layout-2{
+    width: 1300px; 
+    height: 600px; 
+    background-image: url(hero_macbook_air_avail__fpm99qgohx2e_large.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .lap-img{
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+  }
+  .layout-02{
+    position: relative;
+    top: 100px;
+    left: 500px;
+    padding: 10px;
+  
+  }
+  .my-H4{
+    padding: 10px;
+    font-size: 60px;
+  }
+  .para{
+  
+    font-size: 25px;
+  }
+   .para2{
+    padding: 5px;
+    font-size: 25px;
+  }
+   .para3{
+    padding: 10px;
+    font-size: 25px;
+        color: red;
+  }
+  .button1{
+    position: relative;
+    left: 20px;
+  padding: 10px;
+  margin: 10px;
+    width: 100px;
+    border: 1px solid royalblue;
+    border-radius: 20px;
+    background-color: royalblue;
+    color: white;
+    font-size: 15px;
+  }
+  .button2{
+     position: relative;
+    left: 20px;
+    padding: 10px;
+    margin: 10px;
+    width: 70px;
+        border: 1px solid royalblue;
+    border-radius: 20px;
+ 
+    color: royalblue;
+    font-size: 15px;
+  }
+
+  .button2:hover{
+    background-color: royalblue;
+    color: white;
+  }
+  /* layout 3 */
+  .layout-body-03{
+      background-image: url(hero_iphone_family__fuz5j2v5xx6y_large.jpg);
+    background-size: cover;        /* zoom/out jitna chahe */
+    background-position:-900px; /* kis side ko focus mein lana */
+    background-repeat: no-repeat;
+    width:200%;
+    height:600px;
+    position: relative; 
+ 
+
+   
+  
+  }
+.content-3{
+ position: relative;
+ left: 480px;  
+ top: 10px;
+ padding: 10px;
+}
+.iphone{
+  padding: 10px;
+  font-size: 80px;
+}
+.p4{
+  padding: 10px;
+  font-size: 25px;
+}
+.btn4{
+  margin: 10px;
+  padding: 10px;
+  border-radius: 20px;
+   border: 1px solid royalblue;
+   color: white;
+   background-color: royalblue;
+   font-size: 16px;
+
+}
+.btn5{
+  margin: 10px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid royalblue;
+  color: royalblue;
+    font-size: 16px;
+}
+.btn5:hover{
+  color: white;
+  background-color: royalblue;
+}
+/* css body 4 start */
+.body-layout-4{
+  width: 1250px;
+  height: 620px;
+  background-color: #ffffff;          /* box ka plain color (aap chahe toh change kar sakti ho) */
+  background-image: url(promo_ipadpro_avail__s271j89g8kii_large.jpg);
+  background-repeat: no-repeat;
+  background-size: 50% 100%;          /* width = 50% , height = 100%  */
+  background-position: left top;  
+  position: relative;
+  left: 10px;
+
+}
+
+.card2{
+ width: 1250px;
+  height: 620px;
+  background-image: url(promo_chatgpt__ezitunjy33u6_large.jpg);
+  background-size: 50% 100%;
+  background-repeat: no-repeat;
+  background-position:right top ;
+  position: relative;
+  bottom:620px;
+  right: -20px;
+ 
+}
+.card-content{
+  position: relative;
+  top: 90px;
+  left: 170px;
+}
+.h2{
+  color: white;
+  font-size: 70px;
+  padding: 5px;
+  margin: 5px;
+}
+.ipad{
+  color: white;
+    font-size: 20px;
+    padding: 5px;
+    margin: 5px;
+}
+.i-btn{
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid royalblue;
+  background-color: black;
+  color: royalblue;
+   border-radius: 20px;
+   font-size: 15px;
+}
+
+.c-btn{
+   padding: 8px;
+  margin: 5px;
+  border: 1px solid royalblue;
+  border-radius: 20px;
+  color: white;
+  background-color: royalblue;
+     font-size: 15px;
+}
+.card-content2{
+   position: relative;
+  top:100px;
+  left: 800px;
+
+}
+.H2{
+ color: white;
+  font-size: 70px;
+  padding: 5px;
+  margin: 5px;
+
+}
+.my-ipad{
+  color: white;
+    font-size: 20px;
+    padding: 5px;
+    margin: 5px;
+
+}
+.m-btn{
+    padding: 8px;
+  margin: 5px;
+  border: 1px solid royalblue;
+  border-radius: 20px;
+  color: white;
+  background-color: royalblue;
+     font-size: 15px;
+
+}
+.s-btn{
+    padding: 8px;
+  margin: 5px;
+  border: 1px solid royalblue;
+  background-color: black;
+  color: royalblue;
+   border-radius: 20px;
+   font-size: 15px;
+
+
+}
+/* layout 5 start */
+.layout-body-5{
+  width: 600px;
+  height: 500px;
+  background-image: url(promo_airpods_pro_2_avail__vkitqi3okwie_large.jpg);
+  background-size: 650px   500px;
+  background-position: left top;
+  background-repeat: no-repeat;
+  position: relative;
+  bottom:600px;
+  left: 10px;
+
+}
+.content-5{
+  position: relative;
+   top: 300px;
+   left: 180px;
+}
+.H1{
+
+color: white;
+font-size: 50px;
+}
+.para11{
+color: white;
+font-size: 20px;
+margin: 5px;
+}
+.pro-btn{
+  padding: 5px;
+  margin: 5px;
+border: 1px solid royalblue;
+border-radius: 20px;
+ width: 100px;
+ font-size: 50;
+ background-color: royalblue;
+ color: white;
+}
+.b-btn{
+  padding: 5px;
+  margin: 5px;
+  border: 1px solid royalblue;
+  border-radius: 20px;
+ width: 60px;
+ font-size: 20;
+ background-color: black;
+ color: royalblue;
+}
+
+ 
+    .cont-card-2{
+      width: 680px;
+      height: 500px;
+      background-image: url(promo_apple_watch_series_10_avail_lte__c70y29goir42_large.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: 50% 100%;
+      position: relative;
+  bottom:1100px;
+  left: 620px;
+  right: 20px;
+ 
+    }
+    .content-6{
+      position: relative;
+      top: 60px;
+      left: 200px;
+      padding: 10px;
+      
+    }
+    .i-h3{
+      font-size: 50px;
+    }
+    .h5{
+      padding: 0px;
+      font-size: 20px;
+     position: relative;
+     left: 50px;
+
+    }
+.T-para{
+  font-size: 20px;
+margin: 5px;
+  position: relative;
+ left: 50px;
+
+}
+.b-btn
+{
+  padding: 10px;
+  width: 80px;
+    position: relative;
+   left: 50px;
+    background-color: white;
+}
+.pro-btn{
+  width: 120px;
+  font-size: 18px;
+    position: relative;
+   left: 50px;
+  
+}
+.body-layout-7{
+  width: 600px;
+  height: 400px;
+  background-image: url(promo_iphone_tradein__bugw15ka691e_large.jpg);
+  background-size: 800px 400px;
+  background-position: 100% 100%;
+  background-repeat: no-repeat;
+  position: relative;
+  bottom: 1050px;
+  left: 10px;
+}
+.content-7{
+  position: relative;
+  top: 20px;
+  left: 120px;
+
+}
+.g-btn{
+  font-size: 17px;
+  margin: 5px;
+  padding: 8px;
+  border: 1px solid royalblue;
+  background-color: royalblue;
+  color: white;
+  border-radius: 20px;
+  position: relative;
+  left: 20px;
+}
+.trade{
+  margin: 5px;
+  font-size: 45px;
+}
+.trade-para{
+  padding: 8px;
+  width: 250px;
+  font-size: 18px;
+}
+.body-7-layout{
+  width: 1500px;
+  height: 800px;
+  background-image: url(promo_apple_card__5cm7draujpey_large.jpg);
+  background-size: 800px 400px;
+  background-position: 100% 100%;
+  background-repeat: no-repeat;
+  position: relative;
+  bottom: 1850px;
+  right: 80px;
+
+}
+.content-7-card{
+  position: relative;
+  top: 450px;
+  left: 850px;
+  
+
+}
+.card-heading{
+  font-size: 50px;
+padding: 5px;
+}
+.my-para{
+font-size: 20px;
+padding: 5px;
+width: 300px;
+}
+.ap-btn{
+  position: relative;
+  left: 70px;
+padding: 10px;
+border: 1px solid royalblue;
+color: royalblue;
+border-radius: 20px;
+font-size: 16px;
+}
+.image-layout-8{
+  width: 100%;
+  height: 700px;
+ background-image: url(/980x551\ \(4\).jpg);
+  background-size: 100%;
+  background-position: -20px  100px;
+  background-repeat: no-repeat;
+  position: relative;
+  bottom: 1900px;
+  left: 10px;
+  right: -10px;
+  
+}
+.image-content{
+  position: relative;
+  top: 550px;
+  left: 70px;
+}
+.button{
+  color: black;
+  background-color: white;
+  width: 200px;
+  font-size: 20px;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 20px;
+  margin: 5px;
+}
+.p-4{
+  color: white;
+  font-size: 18px;
+  margin: 5px;
+  padding: 5px;
+}
+/* .body-layout-9{
+  width: 500px;
+  height: 300px;
+  background-image: url(./980x551\ \(2\).jpg);
+  background-size: 50%;
+  background-position: 500px 100px;
+  background-repeat: no-repeat;
+  
+} */
+.image2-layout-9{
+  width: 350px;
+  height: 400px;
+  background-image: url(196x196sr.jpg);
+  background-size: 400px;
+  background-repeat: no-repeat;
+  background-position: 50% 100%;
+  position: relative;
+  bottom: 1800px;
+  left: 30px;
+  
+}
+
+
+.image3-layout-9{
+ width: 350px;
+  height: 400px;
+  background-image: url(./196x196SC-DN01.jpg);
+   background-size: 400px;
+  background-repeat: no-repeat;
+  background-position: 50% 100%;
+  position: relative;
+  bottom: 2200px;
+  left: 410px;
+}
+
+.image4-layout-9{
+ width: 455px;
+  height: 400px;
+  background-image: url(./417x236\ \(3\).jpg);
+   background-size: 700px;
+  background-repeat: no-repeat;
+  background-position: 50% 100%;
+  position: relative;
+  bottom: 2600px;
+  left: 790px;
+}
+.paragraph{
+ 
+  position: relative;
+  bottom: 2500px;
+  text-align: justify ;
+  margin: 20px;
+  padding: 30px;
+  word-spacing: 5px;
+  line-break: 5;
+  color: rgb(146, 142, 142);
+  background-color: rgb(255, 255, 255);
+}
+/* layout body 10 */
+.list-1{
+  position: relative;
+  bottom: 2430px;
+  left: 20px;
+  margin: 5px;
+  padding: 10px;
+  word-spacing: 5px;
+   font-size: 15px;
+   color: gray;
+}
+.list-2{
+    position: relative;
+  bottom: 2780px;
+  left: 190px;
+  margin: 5px;
+  padding: 10px;
+  word-spacing: 5px;
+ font-size: 15px;  
+  color: gray;
+
+}
+.list-3{
+     position: relative;
+  bottom: 3080px;
+  left:470px;
+  margin: 5px;
+  padding: 10px;
+  word-spacing: 5px;
+ font-size: 15px;
+  color: gray;
+}
+.list-4{
+     position: relative;
+  bottom: 3370px;
+  left:740px;
+  margin: 5px;
+  padding: 10px;
+  word-spacing: 5px;
+   font-size: 15px;
+ color: gray;
+}
+.list-5{
+     position: relative;
+  bottom: 3690px;
+  left:1050px;
+  margin: 5px;
+  padding: 10px;
+  word-spacing: 5px;
+  font-size: 15px;
+   color: gray;
+
+}
+.paragraph-1{
+position: relative;
+bottom: 3600px;
+text-align: center;
+padding: 10px;
+word-spacing: 3px;
+color: gray;
+}
+footer{
+  position: relative;
+bottom: 3600px;
+text-align: center;
+padding: 10px;  
+word-spacing: 3px;
+color: gray;
+}
+hr{
+   position: relative;
+bottom: 3600px;
+text-align: center;
+padding: 10px;
+word-spacing: 3px;
+color: rgb(227, 221, 221);
+}
